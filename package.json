@@ -1,0 +1,13 @@
+{
+  "name": "rogoff-prompt",
+  "version": "1.0.0",
+  "description": "Check a Claude goal prompt against a seven-part checklist, using TypeSafe's Jev.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test",
+    "probe": "node --env-file-if-exists=.env scripts/probe.js"
+  }
+}

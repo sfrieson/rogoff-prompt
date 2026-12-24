@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goal prompt checklist</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Goal prompt checklist</h1>
+    <p>Paste a goal prompt and see which of the seven parts it covers. The seven parts come from
+      Duncan Rogoff's video <a href="https://www.youtube.com/watch?v=OUbEeJOxjyw&t=342s" target="_blank" rel="noopener">on prompting Claude</a>,
+      put here in other words.</p>
+    <p class="note">This is for goal prompts. If you already know the exact steps you want, write them out as a procedure instead.</p>
+
+    <form id="form">
+      <label for="prompt">Your prompt</label>
+      <textarea id="prompt" rows="12" placeholder="Ramble first, then check what you left out."></textarea>
+      <div class="actions">
+        <button type="submit" id="check">Check</button>
+        <button type="button" id="copy">Copy blank template</button>
+        <span id="message" role="status"></span>
+      </div>
+    </form>
+
+    <section id="results" hidden>
+      <h2 id="summary"></h2>
+      <p id="stale" class="note" hidden>You've edited the prompt since this check.</p>
+      <ol id="parts"></ol>
+    </section>
+
+    <details>
+      <summary>Blank template</summary>
+      <pre id="template">I want [THE THING], because [WHY IT MATTERS]. Success means [A REAL NUMBER].
+
+Excellent looks like this: [DESCRIBE IT VIVIDLY, WITH REFERENCES].
+
+Make use of [TOOLS YOU ALREADY HAVE], and look for anything else that could help.
+
+You're free to change the plan, and the choices are yours to make.
+
+Review the result three separate times, fixing what you find, before handing it over.
+
+When it's done, put it in [WHERE] and send me back [THE LINK OR FILE].
+
+So: [THE GOAL AGAIN, IN ONE SENTENCE]. Take it from here on your own, and don't check in with me until it's finished.</pre>
+    </details>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
